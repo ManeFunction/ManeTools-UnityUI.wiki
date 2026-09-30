@@ -1,5 +1,9 @@
 `Toggle` with three states: on, off, and undefined. Click cycles **on → off → undefined → on**. `State` is `bool?` (`true` / `false` / `null`).
 
+![ThreeStatesToggle screenshot](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/three-states-toggle.gif)
+
+## Usage
+
 ```csharp
 using Mane.Unity.UI;
 using UnityEngine;
@@ -20,7 +24,6 @@ public class FilterRow : MonoBehaviour
     }
 }
 ```
-
 ## Graphics
 
 Unity's `Toggle.graphic` is the **on** visual. Assign:
@@ -41,10 +44,8 @@ Alpha is faded (`CrossFadeAlpha` in play mode; instant in edit mode). Missing gr
 
 Animation: if `undefinedGraphic` alpha is non-zero, state is treated as undefined (`OnDidApplyAnimationProperties`).
 
-## Prefab and inspector
+## Inspector
 
-**GameObject → UI (Canvas) → Three States Toggle - Mane Tools** instantiates the packaged prefab under a Canvas (`UICanvasTools.PlaceUIElement`) and starts Hierarchy rename.
+Control has a pre-defined composed control like standard Unity UI controls under **GameObject → UI (Canvas) → Three States Toggle - Mane Tools**.
 
-The custom inspector includes [[Editor Tools|UINavigationControl]] (mode, wrap-around, explicit targets, Visualize).
-
-> **Screenshot:** `three-states-toggle.png` — same control in on / off / undefined in the scene. Host at `https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/three-states-toggle.png`.
+![ThreeStatesToggle inspector](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/three-states-toggle.png)
