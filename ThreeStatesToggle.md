@@ -1,4 +1,4 @@
-`Toggle` with three states: on, off, and undefined. Click cycles **on → off → undefined → on**. `State` is `bool?` (`true` / `false` / `null`).
+`ThreeStatesToggle` is a `Toggle` with three states: on, off, and undefined. A click cycles **on → off → undefined → on**. `State` is `bool?` (`true` / `false` / `null`).
 
 ![ThreeStatesToggle screenshot](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/three-states-toggle.gif)
 
@@ -24,6 +24,7 @@ public class FilterRow : MonoBehaviour
     }
 }
 ```
+
 ## Graphics
 
 Unity's `Toggle.graphic` is the **on** visual. Assign:
@@ -31,21 +32,21 @@ Unity's `Toggle.graphic` is the **on** visual. Assign:
 - `offGraphic` — shown while off
 - `undefinedGraphic` — shown while undefined
 
-Alpha is faded (`CrossFadeAlpha` in play mode; instant in edit mode). Missing graphics are skipped.
+Alpha fades (`CrossFadeAlpha` in play mode; instantly in edit mode). Missing graphics are skipped.
 
 ## Events and `isOn`
 
 - `onStateValueChanged` — `UnityEvent<bool?>`
-- `StateValueChanged` — same listeners as a C# event
+- `StateValueChanged` — the same listeners, as a C# event
 - Setting `isOn` also sets `State` to true or false (never undefined).
 - Setting `State` updates `isOn` (`true` → on; `false` and `null` → off).
 
 `ToggleGroup` is **not supported** (`group` is obsolete and throws).
 
-Animation: if `undefinedGraphic` alpha is non-zero, state is treated as undefined (`OnDidApplyAnimationProperties`).
+Animation: if the `undefinedGraphic` alpha is non-zero, the state is treated as undefined (`OnDidApplyAnimationProperties`).
 
 ## Inspector
 
-Control has a pre-defined composed control like standard Unity UI controls under **GameObject → UI (Canvas) → Three States Toggle - Mane Tools**.
+A predefined composed control is available, like the standard Unity UI controls, under **GameObject → UI (Canvas) → Three States Toggle - Mane Tools**.
 
 ![ThreeStatesToggle inspector](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/three-states-toggle.png)
