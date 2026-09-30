@@ -4,7 +4,7 @@ Controls and extensions for Unity UI (`uGUI`). Namespace `Mane.Unity.UI` (runtim
 
 Technical information about installation, etc. can be found in the [README.md](https://github.com/ManeFunction/ManeTools-UnityUI).
 
-- [[Color Scheme]] — palette asset, controller, inspector slot rows, `AnimateTo`
+- [[Color Scheme]] — palette asset, controller, and inspector
 - [[ThreeStatesToggle]] — `bool?` State, extra graphics, context-menu prefab
 - [[MaxTMProSize]] — LayoutElement cap (`0` = unlimited)
 - [[Scroll and Layout]] — `SnapTo` / `SnapXTo` / `SnapYTo`, `ManeUIBehaviour`, `RectTransformChangedCatcher`
