@@ -1,5 +1,3 @@
-# ThreeStatesToggle
-
 `Toggle` with three states: on, off, and undefined. Click cycles **on → off → undefined → on**. `State` is `bool?` (`true` / `false` / `null`).
 
 ```csharp

@@ -1,5 +1,3 @@
-# Editor Tools
-
 Editor-only helpers for placing UI and editing `Selectable` navigation. Namespace `Mane.Unity.UI.Editor`.
 
 ## UICanvasTools

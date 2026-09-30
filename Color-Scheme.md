@@ -1,5 +1,3 @@
-# Color Scheme
-
 Named palettes (`ColorScheme` assets) applied to groups of `MaskableGraphic`s by `ColorSchemeController`. Slot `i` maps to scheme color `i`.
 
 Create an asset: **Create → Mane Tools → Color Scheme**.

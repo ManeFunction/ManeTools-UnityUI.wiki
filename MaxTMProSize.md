@@ -1,5 +1,3 @@
-# MaxTMProSize
-
 Caps a `TextMeshProUGUI` preferred size through a sibling `LayoutElement`. **Zero on an axis means no cap** (`preferredWidth` / `preferredHeight` = `-1`).
 
 Requires `TextMeshProUGUI` and `LayoutElement` on the same GameObject (`ExecuteAlways`, one instance per object).

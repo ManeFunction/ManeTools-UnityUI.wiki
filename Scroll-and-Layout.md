@@ -1,5 +1,3 @@
-# Scroll and Layout
-
 Helpers for `ScrollRect` and RectTransform layout callbacks.
 
 ## Snap
