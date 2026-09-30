@@ -1,4 +1,6 @@
-Named palettes (`ColorScheme` assets) applied to groups of `MaskableGraphic`s by `ColorSchemeController`. Slot `i` maps to scheme color `i`.
+`ColorScheme` assets are palettes that applied to groups of `MaskableGraphic`s by `ColorSchemeController`. Slot `i` maps to scheme color `i`.
+
+Perfect for keeping colors consistent and hot-swapping color themes for simple graphics that can be colored with the component's color.
 
 Create an asset: **Create → Mane Tools → Color Scheme**.
 
@@ -22,7 +24,7 @@ public class ThemeSwitcher : MonoBehaviour
 
 ## ColorScheme
 
-ScriptableObject. `_colors` is a `Color[]`. Indexer returns **white** if the index is out of range (or the array is null). `Length` is the array length.
+ScriptableObject. `_colors` is a `Color[]`. The indexer returns **white** if the index is out of range (or the array is null). `Length` is the array length.
 
 ![ColorScheme asset screenshot](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/color-scheme-asset.png)
 
@@ -33,17 +35,17 @@ ScriptableObject. `_colors` is a `Color[]`. Indexer returns **white** if the ind
 ![ColorScheme Controller screenshot](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/color-scheme-controller.png)
 
 - `ColorScheme` setter calls `Refresh()` immediately.
-- `Refresh()` paints every graphic in slot `i` with scheme color `i`. Missing scheme or empty slots: no-op.
+- `Refresh()` paints every graphic in slot `i` with scheme color `i`. A missing scheme, or empty slots: no-op.
 - `GetGraphicColor(i)` is the first graphic in that slot (white if none).
 - `SetGraphicsColor(i, color)` writes every graphic in the slot.
 - `SetColorSchemeWithoutRefresh` stores the asset without painting (used while animating).
 
-`Awake` refreshes. Editor `OnEnable` on the custom inspector also refreshes so you see colors without entering Play mode.
+`Awake` refreshes. The custom inspector's `OnEnable` also refreshes, so you see colors without entering Play mode.
 
 ### AnimateTo
 
-Lerps current graphic colors toward `colorScheme` over `duration` seconds (`Time.deltaTime`). Default curve is linear.
+Lerps the current graphic colors toward `colorScheme` over `duration` seconds (`Time.deltaTime`). The default curve is linear.
 
-- `duration <= 0` or there is **no current scheme** → snap via the `ColorScheme` setter.
-- Target scheme null, or **different `Length`** than the current scheme → no-op.
-- Stops previous animate coroutines.
+- `duration <= 0`, or there is **no current scheme** → snap via the `ColorScheme` setter.
+- A null target scheme, or a **different `Length`** from the current scheme → no-op.
+- Stops any previous animation coroutines.
