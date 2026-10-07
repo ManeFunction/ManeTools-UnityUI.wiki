@@ -28,14 +28,40 @@ private static void Create(MenuCommand menuCommand)
 | `IsValidCanvas` | Active, not hidden, current stage. |
 | `BeginHierarchyRename()` | Focus Hierarchy and start rename next tick. |
 
+## UIInteractionControl
+
+![UIInteractionControl](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/ui-interaction-control.png)
+
+Reusable UI Toolkit **Interaction** block for a custom `Selectable`. It is a foldable block (collapsed by default, state remembered per component type) with:
+
+- **Interactable**
+- **Transition**, **Target Graphic**, **Colors**, **Sprite State**, **Animation Triggers**. Only the fields that match the chosen transition are shown, plus warnings when a color transition has no Graphic or a sprite swap has no Image.
+- A [`UINavigationControl`](#uinavigationcontrol).
+
+Add it to your inspector UXML and call `Bind` once. `ThreeStatesToggle` uses it this way.
+
+```xml
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:mui="Mane.Unity.UI.Editor" editor-extension-mode="True">
+    <mui:UIInteractionControl name="interaction" />
+    <!-- your own fields -->
+</ui:UXML>
+```
+
+```csharp
+protected override void BuildInspector(VisualElement root)
+{
+    root.Q<UIInteractionControl>("interaction").Bind(serializedObject);
+}
+```
+
+It binds the standard `Selectable` fields (`m_Interactable`, `m_Transition`, `m_TargetGraphic`, `m_Colors`, `m_SpriteState`, `m_AnimationTriggers`, `m_Navigation`), so your component must derive from `Selectable`. Set `collapsed-by-default="false"` to start expanded. The inner navigation block is available as `.Navigation`.
+
 ## UINavigationControl
 
-Reusable UI Toolkit block for a `Selectable`'s `Navigation`: mode, wrap-around (horizontal/vertical), explicit targets, and **Visualize**.
+The navigation part of the Interaction block, also usable on its own: mode, wrap-around (horizontal/vertical), explicit targets, and **Visualize**.
 
-Default binding path is `m_Navigation`. Call `Bind(serializedObject)` from a custom inspector (ThreeStatesToggle already does).
+Default binding path is `m_Navigation`. Call `Bind(serializedObject)` from a custom inspector (`UIInteractionControl` does it for you).
 
 `Navigation.Mode` is `[Flags]`. The popup (`NavigationModeField`) lets you combine bits, including Automatic + Explicit (“Everything”).
 
 Visualize draws Scene View arrows between `Selectable.FindSelectableOn*` results (same PrefKey as Unity's own selectable editor: `SelectableEditor.ShowNavigation`). Selected control is brighter. The overlay is subscribed only while a navigation control is in the inspector.
-
-> **Screenshot:** `navigation-visualize.png` — Scene View arrows on after Visualize. Host at `https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/navigation-visualize.png`.
