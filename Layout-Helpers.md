@@ -7,8 +7,10 @@ Helpers for RectTransform layout callbacks.
 ```csharp
 public class AmazingComponent : ManeUIBehaviour
 {
-    private void Awake()
+    protected void Awake()
     {
+        base.Awake();
+
         float rotationZ = transform.localRotation.eulerAngles.z;
         float positionX = rectTransform.anchoredPosition.x;
     }
