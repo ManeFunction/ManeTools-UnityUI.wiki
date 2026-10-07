@@ -7,7 +7,8 @@ Technical information about installation, etc. can be found in the [README.md](h
 - [[Color Scheme]] — palette asset, controller, and inspector
 - [[ThreeStatesToggle]] — `bool?` State, extra graphics, context-menu prefab
 - [[MaxTMProSize]] — LayoutElement cap for text elements
-- [[Scroll and Layout]] — `SnapTo` / `SnapXTo` / `SnapYTo`, `ManeUIBehaviour`, `RectTransformChangedCatcher`
+- [[Scroll Snap]] — `SnapTo` / `SnapXTo` / `SnapYTo` for `ScrollRect`
+- [[Layout Helpers]] — `ManeUIBehaviour`, `RectTransformChangedCatcher`
 - [[Editor Tools]] — `UICanvasTools` for custom menus; reusable `UINavigationControl` / `NavigationModeField`
 
 Package id: `com.manefunction.tools-unity-ui`.
