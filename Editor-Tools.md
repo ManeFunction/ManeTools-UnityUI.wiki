@@ -65,3 +65,9 @@ Default binding path is `m_Navigation`. Call `Bind(serializedObject)` from a cus
 `Navigation.Mode` is `[Flags]`. The popup (`NavigationModeField`) lets you combine bits, including Automatic + Explicit (“Everything”).
 
 Visualize draws Scene View arrows between `Selectable.FindSelectableOn*` results (same PrefKey as Unity's own selectable editor: `SelectableEditor.ShowNavigation`). Selected control is brighter. The overlay is subscribed only while a navigation control is in the inspector.
+
+## Script templates
+
+**Create → Scripting → UIBehaviour** and **Create → Scripting → ManeUIBehaviour** follow Unity's script menu: the Project window asks for a name, and the class name and root namespace come from that name and the assembly definition.
+
+The class body is empty.

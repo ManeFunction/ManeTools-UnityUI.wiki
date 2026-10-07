@@ -9,6 +9,6 @@ Technical information about installation, etc. can be found in the [README.md](h
 - [[MaxTMProSize]] — LayoutElement cap for text elements
 - [[Scroll Snap]] — `SnapTo` / `SnapXTo` / `SnapYTo` for `ScrollRect`
 - [[Layout Helpers]] — `ManeUIBehaviour`, `RectTransformChangedCatcher`
-- [[Editor Tools]] — `UICanvasTools` for custom menus; reusable `UIInteractionControl` / `UINavigationControl` / `NavigationModeField`
+- [[Editor Tools]] — **Create → Scripting** for `UIBehaviour` and `ManeUIBehaviour`; `UICanvasTools` for custom menus; reusable `UIInteractionControl` / `UINavigationControl` / `NavigationModeField`
 
 Package id: `com.manefunction.tools-unity-ui`.
