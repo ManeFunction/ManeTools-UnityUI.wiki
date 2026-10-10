@@ -19,9 +19,9 @@ and Maximum Height, if you need it.
 
 ![Max Size both](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/max-size-both.png)
 
-`MaxTMProSize` caps a `TextMeshProUGUI`'s preferred size through a sibling `LayoutElement`. **Zero on an axis means no cap** (`preferredWidth` / `preferredHeight` = `-1`).
+`MaxTMProSize` caps a `TextMeshProUGUI`'s preferred size. It is a layout element itself with layout priority 2, so the capped value wins over the text and over a `LayoutElement` with the default priority (1). **Zero on an axis means no cap**: the text's own preferred size, or a `LayoutElement`'s, applies.
 
-Requires `TextMeshProUGUI` and `LayoutElement` on the same GameObject (`ExecuteAlways`, one instance per object).
+Requires `TextMeshProUGUI` on the same GameObject (`ExecuteAlways`, one instance per object). Disabling or removing the component removes the caps.
 
 ```csharp
 using Mane.Unity.UI;
