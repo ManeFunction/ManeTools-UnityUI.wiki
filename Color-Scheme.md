@@ -34,18 +34,18 @@ ScriptableObject. `_colors` is a `Color[]`. The indexer returns **white** if the
 
 ![ColorScheme Controller screenshot](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/color-scheme-controller.png)
 
-- `ColorScheme` setter calls `Refresh()` immediately.
+- `ColorScheme` setter stops a running `AnimateTo` and calls `Refresh()` immediately.
 - `Refresh()` paints every graphic in slot `i` with scheme color `i`. A missing scheme, or empty slots: no-op.
 - `GetGraphicColor(i)` is the first graphic in that slot (white if none).
 - `SetGraphicsColor(i, color)` writes every graphic in the slot.
 - `SetColorSchemeWithoutRefresh` stores the asset without painting (used while animating).
 
-`Awake` refreshes. The custom inspector's `OnEnable` also refreshes, so you see colors without entering Play mode.
+`OnEnable` refreshes, so an animation cut short by deactivation still ends on the target colors. The custom inspector's `OnEnable` also refreshes, so you see colors without entering Play mode.
 
 ### AnimateTo
 
 Lerps the current graphic colors toward `colorScheme` over `duration` seconds (`Time.deltaTime`). The default curve is linear.
 
-- `duration <= 0`, or there is **no current scheme** → snap via the `ColorScheme` setter.
+- `duration <= 0`, **no current scheme**, or an inactive controller → snap via the `ColorScheme` setter.
 - A null target scheme, or a **different `Length`** from the current scheme → no-op.
-- Stops any previous animation coroutines.
+- Stops the previous animation, and continues from the current colors.
