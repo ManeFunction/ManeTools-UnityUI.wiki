@@ -7,7 +7,7 @@ Technical information about installation, etc. can be found in the [README.md](h
 - [[Color Scheme]] — palette asset, controller, and inspector
 - [[ThreeStatesToggle]] — `bool?` State, extra graphics, context-menu prefab
 - [[MaxTMProSize]] — preferred size cap for text elements
-- [[Scroll Snap]] — `SnapTo` / `SnapXTo` / `SnapYTo` for `ScrollRect`
+- [[Scroll Snap]] — `SnapTo` / `SnapXTo` / `SnapYTo` center a child in a `ScrollRect`
 - [[Layout Helpers]] — `ManeUIBehaviour`, `RectTransformChangedCatcher`
 - [[Editor Tools]] — **Create → Scripting** for `UIBehaviour` and `ManeUIBehaviour`; `UICanvasTools` for custom menus; reusable `UIInteractionControl` / `UINavigationControl` / `NavigationModeField`
 
