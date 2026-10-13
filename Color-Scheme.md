@@ -26,13 +26,13 @@ public class ThemeSwitcher : MonoBehaviour
 
 ScriptableObject. `_colors` is a `Color[]`. The indexer returns **white** if the index is out of range (or the array is null). `Length` is the array length.
 
-![ColorScheme asset screenshot](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/color-scheme-asset.png)
+![ColorScheme asset screenshot](Images/color-scheme-asset.png)
 
 ## ColorSchemeController
 
 **Add Component → Mane Tools → UI → Color Scheme Controller**.
 
-![ColorScheme Controller screenshot](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/color-scheme-controller.png)
+![ColorScheme Controller screenshot](Images/color-scheme-controller.png)
 
 - `ColorScheme` setter stops a running `AnimateTo` and calls `Refresh()` immediately.
 - `Refresh()` paints every graphic in slot `i` with scheme color `i`. A missing scheme, or empty slots: no-op.

@@ -30,7 +30,7 @@ private static void Create(MenuCommand menuCommand)
 
 ## UIInteractionControl
 
-![UIInteractionControl](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/ui-interaction-control.png)
+![UIInteractionControl](Images/ui-interaction-control.png)
 
 Reusable UI Toolkit **Interaction** block for a custom `Selectable`. It is a foldable block (collapsed by default, state remembered per component type) with:
 

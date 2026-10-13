@@ -1,6 +1,6 @@
 `ThreeStatesToggle` is a `Toggle` with three states: on, off, and undefined. A click cycles **on → off → undefined → on**. `State` is `bool?` (`true` / `false` / `null`).
 
-![ThreeStatesToggle screenshot](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/three-states-toggle.gif)
+![ThreeStatesToggle screenshot](Images/three-states-toggle.gif)
 
 ## Usage
 
@@ -49,4 +49,4 @@ Animation: if the `undefinedGraphic` alpha is non-zero, the state is treated as 
 
 A predefined composed control is available, like the standard Unity UI controls, under **GameObject → UI (Canvas) → Three States Toggle - Mane Tools**.
 
-![ThreeStatesToggle inspector](https://raw.githubusercontent.com/wiki/ManeFunction/ManeTools-UnityUI/Images/three-states-toggle.png)
+![ThreeStatesToggle inspector](Images/three-states-toggle.png)
