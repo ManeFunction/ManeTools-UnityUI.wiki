@@ -62,7 +62,7 @@ The navigation part of the Interaction block, also usable on its own: mode, wrap
 
 Default binding path is `m_Navigation`. Call `Bind(serializedObject)` from a custom inspector (`UIInteractionControl` does it for you).
 
-`Navigation.Mode` is `[Flags]`. The popup (`NavigationModeField`) lets you combine bits, including Automatic + Explicit (“Everything”).
+`Navigation.Mode` is `[Flags]`, so the mode is Unity's flags popup, as in the built-in `Selectable` inspector: you can combine bits, including Automatic + Explicit (“Everything”).
 
 Visualize draws Scene View arrows between `Selectable.FindSelectableOn*` results (same PrefKey as Unity's own selectable editor: `SelectableEditor.ShowNavigation`). Selected control is brighter. The overlay is subscribed only while a navigation control is in the inspector.
 

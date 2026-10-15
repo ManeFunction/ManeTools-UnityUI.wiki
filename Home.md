@@ -9,6 +9,6 @@ Technical information about installation, etc. can be found in the [README.md](h
 - [[MaxTMProSize]] — preferred size cap for text elements
 - [[Scroll Snap]] — `SnapTo` / `SnapXTo` / `SnapYTo` center a child in a `ScrollRect`, `ScrollTo` / `ScrollXTo` / `ScrollYTo` animate it
 - [[Layout Helpers]] — `ManeUIBehaviour`, `RectTransformChangedCatcher`
-- [[Editor Tools]] — **Create → Scripting** for `UIBehaviour` and `ManeUIBehaviour`; `UICanvasTools` for custom menus; reusable `UIInteractionControl` / `UINavigationControl` / `NavigationModeField`
+- [[Editor Tools]] — **Create → Scripting** for `UIBehaviour` and `ManeUIBehaviour`; `UICanvasTools` for custom menus; reusable `UIInteractionControl` / `UINavigationControl`
 
 Package id: `com.manefunction.tools-unity-ui`.
