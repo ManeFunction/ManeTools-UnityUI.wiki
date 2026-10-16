@@ -32,7 +32,7 @@ Unity's `Toggle.graphic` is the **on** visual. Assign:
 - `offGraphic` — shown while off
 - `undefinedGraphic` — shown while undefined
 
-Alpha fades (`CrossFadeAlpha` in play mode; instantly in edit mode). Missing graphics are skipped.
+They follow **Toggle Transition** like the checkmark: with `Fade`, alpha fades (`CrossFadeAlpha`, 0.1 s) in play mode; with `None`, they switch instantly. In edit mode they always switch instantly, and changing the state in the inspector shows it right away. Missing graphics are skipped.
 
 ## Events and `isOn`
 
