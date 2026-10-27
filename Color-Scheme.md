@@ -38,7 +38,6 @@ ScriptableObject. `_colors` is a `Color[]`. The indexer returns **white** if the
 - `Refresh()` paints every graphic in slot `i` with scheme color `i`. A missing scheme, or empty slots: no-op.
 - `GetGraphicColor(i)` is the first graphic in that slot (white if none).
 - `SetGraphicsColor(i, color)` writes every graphic in the slot.
-- `SetColorSchemeWithoutRefresh` stores the asset without painting (used while animating).
 
 `OnEnable` refreshes, so an animation cut short by deactivation still ends on the target colors. The custom inspector's `OnEnable` also refreshes, so you see colors without entering Play mode.
 
