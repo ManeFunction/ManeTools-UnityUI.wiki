@@ -12,3 +12,5 @@ Technical information about installation, etc. can be found in the [README.md](h
 - [[Editor Tools]] — **Create → Scripting** for `UIBehaviour` and `ManeUIBehaviour`; `UICanvasTools` for custom menus; reusable `UIInteractionControl` / `UINavigationControl`
 
 Package id: `com.manefunction.tools-unity-ui`.
+
+![](Images/dependencies.png)
